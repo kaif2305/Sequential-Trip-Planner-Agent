@@ -32,13 +32,20 @@ The system uses **SequentialAgent orchestration**, ensuring each step runs in st
 ## 🔄 Sequential Pipeline Flow
 
 User Input
-↓
-OutlineAgent (Extract trip details)
-↓
-BudgeterAgent (Call cost estimation tool)
-↓
-FinalizerAgent (Generate final trip plan)
-↓
+   │
+   ▼
+OutlineAgent
+(Extract structured trip details)
+   │
+   ▼
+BudgeterAgent
+(Call deterministic cost estimation tool)
+   │
+   ▼
+FinalizerAgent
+(Generate itinerary + packing list + budget summary)
+   │
+   ▼
 Final Output
 
 
